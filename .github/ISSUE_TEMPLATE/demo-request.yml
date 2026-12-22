@@ -1,0 +1,24 @@
+name: Demo or licensing request
+description: Ask for a demo, a trial or commercial terms
+title: "[Demo] "
+body:
+  - type: markdown
+    attributes:
+      value: This form is public. Please leave out confidential details and images.
+  - type: dropdown
+    id: interest
+    attributes:
+      label: What are you interested in?
+      options: [Demo, Trial on my own photo, Buying or licensing, Something else]
+    validations:
+      required: true
+  - type: textarea
+    id: need
+    attributes:
+      label: What do you want to model, and roughly how many?
+    validations:
+      required: true
+  - type: input
+    id: software
+    attributes:
+      label: Which 3D software do you use?
